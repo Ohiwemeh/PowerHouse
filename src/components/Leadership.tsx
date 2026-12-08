@@ -177,65 +177,7 @@ const leaders: Leader[] = [
   },
 ];
 
-const womenWings: Leader[] = [
-  {
-    name: " KOLAWOLE DEBORAH ABIOLA",
-    role: "Women Wings Representative OSUN STATE",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.57_g9hqho.jpg",
-  },
-  {
-    name: " ETIM, COMFORT ETIM",
-    role: "Women Wings Representative CROSS RIVER STATE",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760836/WhatsApp_Image_2026-11-26_at_19.53.57_1_zbcnza.jpg",
-  },
-  {
-    name: " AMB(DR) CHIEF MRS FALETI OLUTAYO ADEOLA JP",
-    role: "Women Wings Representative OYO STATE ",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-26_at_19.53.57_2_jqjrac.jpg",
-  },
-  {
-    name: "Yusuf Nurat Adetutu",
-    role: "Women Wings Representative Ekiti State",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.57_3_dffoaq.jpg",
-  },
-  {
-    name: "Tarimotimi Torunana",
-    role: "Women Wings Representative Bayelsa State",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.58_idsfyi.jpg",
-  },
-  {
-    name: "Gloria Elama Macauley",
-    role: "Women Wings Representative Lagos State",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.58_1_tdcabg.jpg",
-  },
-  {
-    name: "GLORIA JALOGHO",
-    role: "Women Wings Representative DELTA STATE ",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760838/WhatsApp_Image_2026-11-26_at_20.09.35_wq2wkc.jpg",
-  },
-  {
-    name: "ADEBIYI OLUYEMI ESTHER",
-    role: "Women Wings Representative ONDO STATE",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-27_at_03.46.43_vjt10p.jpg",
-  },
-  {
-    name: "Blessing Emmanuel",
-    role: "Women Wings Representative Rivers State",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-27_at_03.47.34_g0gbve.jpg",
-  },
-  {
-    name: "Madu Florence Tochi ",
-    role: "Women Wings Representative Enugu State",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-27_at_03.47.34_1_fmmp4x.jpg",
-  },
-  {
-    name: "Ekechukwu Evelyn Nmaugo",
-    role: "Women Wings Representative Imo State",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760832/WhatsApp_Image_2026-11-27_at_03.47.35_hhqnt2.jpg",
-  },
 
-
-]
 
 // State Commissioners get their own subsection below the main leadership grid.
 const commissioners: Leader[] = [
@@ -326,6 +268,66 @@ const commissioners: Leader[] = [
   },
   
 ];
+
+const womenWings: Leader[] = [
+  {
+    name: " KOLAWOLE DEBORAH ABIOLA",
+    role: "Women Wings Representative OSUN STATE",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.57_g9hqho.jpg",
+  },
+  {
+    name: " ETIM, COMFORT ETIM",
+    role: "Women Wings Representative CROSS RIVER STATE",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760836/WhatsApp_Image_2026-11-26_at_19.53.57_1_zbcnza.jpg",
+  },
+  {
+    name: " AMB(DR) CHIEF MRS FALETI OLUTAYO ADEOLA JP",
+    role: "Women Wings Representative OYO STATE ",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-26_at_19.53.57_2_jqjrac.jpg",
+  },
+  {
+    name: "Yusuf Nurat Adetutu",
+    role: "Women Wings Representative Ekiti State",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.57_3_dffoaq.jpg",
+  },
+  {
+    name: "Tarimotimi Torunana",
+    role: "Women Wings Representative Bayelsa State",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.58_idsfyi.jpg",
+  },
+  {
+    name: "Gloria Elama Macauley",
+    role: "Women Wings Representative Lagos State",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760834/WhatsApp_Image_2026-11-26_at_19.53.58_1_tdcabg.jpg",
+  },
+  {
+    name: "GLORIA JALOGHO",
+    role: "Women Wings Representative DELTA STATE ",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760838/WhatsApp_Image_2026-11-26_at_20.09.35_wq2wkc.jpg",
+  },
+  {
+    name: "ADEBIYI OLUYEMI ESTHER",
+    role: "Women Wings Representative ONDO STATE",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-27_at_03.46.43_vjt10p.jpg",
+  },
+  {
+    name: "Blessing Emmanuel",
+    role: "Women Wings Representative Rivers State",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-27_at_03.47.34_g0gbve.jpg",
+  },
+  {
+    name: "Madu Florence Tochi ",
+    role: "Women Wings Representative Enugu State",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760833/WhatsApp_Image_2026-11-27_at_03.47.34_1_fmmp4x.jpg",
+  },
+  {
+    name: "Ekechukwu Evelyn Nmaugo",
+    role: "Women Wings Representative Imo State",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795760832/WhatsApp_Image_2026-11-27_at_03.47.35_hhqnt2.jpg",
+  },
+
+
+]
 
 
 const SenatorialDistrictCoordinator : Leader[] = [
@@ -574,15 +576,38 @@ const SenatorialDistrictCoordinator : Leader[] = [
   
 ];
 
-const LocalGovernmentCoordinators : Leader[] = [
-  // {
-  //   name: "",
-  //   role: "Local Government Coordinator ",
-  //   image:"",
-  // },
-  
- 
-  
+const LocalGovernmentCoordinators: Leader[] = [
+  { name: "Comr. Samuel Essien", role: "Abak Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/01_Comr_Samuel_Essien_Abak_uhsqik.png" },
+  { name: "Macus Abraham Isaac", role: "Eastern Obolo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741516/02_Macus_Abraham_Isaac_Eastern_Obolo_ogbye0.png" },
+  { name: "Jolly James Atai", role: "Eket Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741516/03_Jolly_James_Atai_Eket_domisn.png" },
+  { name: "Pst. Macauley J. Nyoho", role: "Esit Eket Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741516/04_Pst_Macauley_J_Nyoho_Esit_Eket_pe3wng.png" },
+  { name: "Ukpong Ukpong Udofia", role: "Essien Udim Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/05_Ukpong_Ukpong_Udofia_Essien_Udim_egfdn7.png" },
+  { name: "Ekanem Etetor Imonte", role: "Etim Ekpo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741518/06_Ekanem_Etetor_Imonte_Etim_Ekpo_jkf2ae.png" },
+  { name: "Daniel Ime Daniel", role: "Etinan Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/07_Daniel_Ime_Daniel_Etinan_emsn1e.png" },
+  { name: "Asuquo Asuquo", role: "Ibeno Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/08_Asuquo_Asuquo_Ibeno_tuw3p3.png" },
+  { name: "Joseph Okon Essien", role: "Ibesikpo Asutan Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/09_Joseph_Okon_Essien_Ibesikpo_Asutan_zy6sgg.png" },
+  { name: "Engr. Okokon David", role: "Ibiono Ibom Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/10_Engr_Okokon_David_Ibiono_Ibom_a8svpj.png" },
+  { name: "Boniface F. Ikpan", role: "Ika Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/11_Boniface_F_Ikpan_IKA_LGA_uypy5p.png" },
+  { name: "Isang Edem Udo", role: "Ikono Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741518/12_Isang_Edem_Udo_Ikono_LGA_okdhsj.png" },
+  { name: "Idongesit Umoh", role: "Ikot Abasi Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741518/13_Idongesit_Umoh_Ikot_Abasi_n1upvg.png" },
+  { name: "David Effiong Uwakmfon", role: "Ikot Ekpene Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/14_David_Effiong_Uwakmfon_Ikot_Ekpene_zgkkza.png" },
+  { name: "Engr. Akaninyene B. Otu", role: "Ini Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/15_Engr_Akaninyene_B_Otu_INI_LG_xui1df.png" },
+  { name: "Inyene Inameti Essah", role: "Itu Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741520/16_Inyene_Inameti_Essah_ITU_lmfohd.png" },
+  { name: "Bassey Effiong Okon", role: "Mbo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741520/17_Bassey_Effiong_Okon_Mbo_yoz8m7.png" },
+  { name: "Victor Reginous Esu", role: "Mkpat Enin Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741520/18_Victor_Reginous_Esu_Mkpat_Enin_r79pgz.png" },
+  { name: "Aniekan Udo Dan", role: "Nsit Atai Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741521/19_Aniekan_Udo_Dan_Nsit_Atai_fhq7qu.png" },
+  { name: "John Asuquo Bassey", role: "Nsit Ibom Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741520/20_John_Asuquo_Bassey_Nsit_Ibom_cjhcfw.png" },
+  { name: "Inyang Gabriel Ekpo", role: "Nsit Ubium Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741521/21_Inyang_Gabriel_Ekpo_Nsit_Ubium_fpjgls.png" },
+  { name: "Jimmy Raphael Umouyoh", role: "Obot Akara Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741518/22_Jimmy_Raphael_Umouyoh_Obot_Akara_ti2fsz.png" },
+  { name: "Felix Patrick Ebenso", role: "Okobo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/23_Felix_Patrick_Ebenso_Okobo_z89q78.png" },
+  { name: "Kufre Evans Udo", role: "Onna Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/24_Kufre_Evans_Udo_Onna_sds1lw.png" },
+  { name: "Wisdom Anietie James", role: "Oron Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/25_Wisdom_Anietie_James_Oron_idgmhk.png" },
+  { name: "Itoro Monday Akpan", role: "Oruk Anam Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/26_Itoro_Monday_Akpan_Oruk_Anam_ugxybo.png" },
+  { name: "Andem Linus Andem", role: "Udung Uko Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741518/27_Andem_Linus_Andem_Udung_Uko_gj7xku.png" },
+  { name: "Godwin Alexander Akpan", role: "Ukanafun Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741518/28_Godwin_Alexander_Akpan_Ukanafun_h5xh8b.png" },
+  { name: "Utitofonidara Paul M.", role: "Uruan Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/29_Utitofonidara_Paul_M_Uruan_nb2jd1.png" },
+  { name: "Victor Kponuko E.", role: "Urue Offiong/Uruko Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/30_Victor_Kponuko_E_Urue_Offiong_Uruko_g7hjkx.png" },
+  { name: "Victor James Orok", role: "Uyo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/31_Victor_James_Orok_Uyo_LG_x70jik.png" },
 ];
 
 function LeaderCard({ leader, index }: { leader: Leader; index: number }) {
