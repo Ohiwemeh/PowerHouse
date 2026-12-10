@@ -700,6 +700,12 @@ const LocalGovernmentCoordinators: Leader[] = [
   { name: "Mmemshima Comfort Adaa", role: "Vandeikya Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743942/23_Mmemshima_Comfort_Adaa_Vandeikya_vione4.png" }, 
 ];
 
+
+// Ask Cloudinary for a small, face-cropped, auto-format version
+function thumb(url: string) {
+  return url.replace("/upload/", "/upload/w_240,h_240,c_fill,g_face,f_auto,q_auto/");
+}
+
 function LeaderCard({ leader, index }: { leader: Leader; index: number }) {
   const name = leader.name.trim();
   const initials = name === "TBA"
@@ -729,12 +735,13 @@ function LeaderCard({ leader, index }: { leader: Leader; index: number }) {
       }`}>
         {leader.image ? (
           <Image
-            src={leader.image}
-            alt={leader.name}
-            fill
-            sizes="112px"
-            className="object-cover object-top"
-          />
+  src={thumb(leader.image)}
+  alt={name}
+  fill
+  sizes="112px"
+  unoptimized
+  className="object-cover object-top"
+/>
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-navy/8">
             <span className="font-heading text-lg font-bold text-navy/30">{initials}</span>
