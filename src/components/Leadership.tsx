@@ -188,7 +188,7 @@ const commissioners: Leader[] = [
   },
   { name: "Engr. James Meneko",
      role: "Delta State Commissioner", 
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfr.png"
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfrd.png"
    },
   {
     name: "ADETAYO FUNMITO ADESEYE",
