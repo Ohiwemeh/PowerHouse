@@ -273,7 +273,7 @@ const commissioners: Leader[] = [
   {
     name: "AMB. UBANI CHINWENDU REGINA",
     role: "ABIA STATE COMMISSIONER",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925546/WhatsApp_Image_2026-12-09_at_15.15.34_3_ncy4gm.jpg",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925540/WhatsApp_Image_2026-12-09_at_15.15.35_1_goskvl.jpg",
   },
   
 ];
