@@ -838,34 +838,31 @@ export default function Leadership() {
           </motion.div>
         </div>
         {/* Local Government Coordinators subsection */}
-          <div className= "mt-16">
-            <div className="mb-8">
-              <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-                Local Government Coordinators
-              </span>
-              <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
-                Local Government Coordinators
-              </h3>
-              <p className="mt-2 text-base text-navy/60">
-                Representing PHHTTAI across Nigeria's local governments.
-              </p>
+          <div className="mt-16">
+  <div className="mb-8">
+    <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
+      Local Government Coordinators
+    </span>
+    <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+      Local Government Coordinators
+    </h3>
+    <p className="mt-2 text-base text-navy/60">
+      Representing PHHTTAI across Nigeria&apos;s local governments.
+    </p>
 
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.1 }}
-                transition={{ staggerChildren: 0.07 }}
-                className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
-              >
-                {LocalGovernmentCoordinators.map((leader, i) => (
-                  <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
-                ))}
-
-              </motion.div>
-              
-
-            </div>
-          </div>
+    <motion.div
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: "some" }}
+      transition={{ staggerChildren: 0.07 }}
+      className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
+    >
+      {LocalGovernmentCoordinators.map((leader, i) => (
+        <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
+      ))}
+    </motion.div>
+  </div>
+</div>
       </div>
     </section>
   );
