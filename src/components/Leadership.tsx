@@ -186,7 +186,10 @@ const commissioners: Leader[] = [
     role: "LAGOS STATE COMMISSIONER",
     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1784107393/WhatsApp_Image_2026-07-03_at_12.49.04_c7epvt.jpg",
   },
-  { name: "Engr. James Meneko", role: "Delta State Commissioner", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfrd.png" },
+  { name: "Engr. James Meneko",
+     role: "Delta State Commissioner", 
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfr.png"
+   },
   {
     name: "ADETAYO FUNMITO ADESEYE",
     role: "OGUN STATE COMMISSIONER",
@@ -266,6 +269,11 @@ const commissioners: Leader[] = [
     name: "Dr. Okpukpan Silas Obot",
     role: "Anambra Commissioner",
     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795499677/WhatsApp_Image_2026-11-23_at_21.34.21_xhdwa7.jpg",
+  },
+  {
+    name: "AMB. UBANI CHINWENDU REGINA",
+    role: "ABIA STATE COMMISSIONER",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925546/WhatsApp_Image_2026-12-09_at_15.15.34_3_ncy4gm.jpg",
   },
   
 ];
@@ -567,9 +575,31 @@ const SenatorialDistrictCoordinator : Leader[] = [
     role: "Senatorial District Coordinator Lagos West ",
     image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795604825/WhatsApp_Image_2026-11-25_at_11.34.46_nnhylv.jpg",
   },
-   { name: "Frank Uromieyaghan", role: "Delta South Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743906/02_Frank_Uromieyaghan_Delta_South_Senatorial_District_Coordinator_liy2ub.png" },
-  { name: "Chief Osita Ijomah", role: "Delta North Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/03_Chief_Osita_Ijomah_Delta_North_Senatorial_District_Coordinator_q1b6eb.png" },
-  { name: "Mrs. Kate Temisa", role: "Delta Central Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/04_Mrs_Kate_Temisa_Delta_Central_Senatorial_District_Coordinator_o4vmji.png" },
+   { name: "Frank Uromieyaghan", 
+    role: "Delta South Senatorial District Coordinator",
+     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743906/02_Frank_Uromieyaghan_Delta_South_Senatorial_District_Coordinator_liy2ub.png"
+    },
+  { name: "Chief Osita Ijomah",
+    role: "Delta North Senatorial District Coordinator",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/03_Chief_Osita_Ijomah_Delta_North_Senatorial_District_Coordinator_q1b6eb.png" },
+  { name: "Mrs. Kate Temisa", 
+    role: "Delta Central Senatorial District Coordinator", 
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/04_Mrs_Kate_Temisa_Delta_Central_Senatorial_District_Coordinator_o4vmji.png" },
+   {
+    name: "Nwadinma Ogbonna Chijindu",
+    role: "Abia South Senatorial District Coordinator",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925543/WhatsApp_Image_2026-12-09_at_15.15.33_1_j9mb9s.jpg",
+  },
+  {
+    name: "Kanu C Idei ",
+    role: "Abia North Senatorial District Coordinator",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925541/WhatsApp_Image_2026-12-09_at_15.15.34_2_ojsb6y.jpg",
+  },
+  {
+    name: "UKA MARCUS EGWUONWU",
+    role: "Abia central Senatorial District Coordinator",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925546/WhatsApp_Image_2026-12-09_at_15.15.34_3_ncy4gm.jpg",
+  },
   // {
   //   name: "",
   //   role: "Senatorial District Coordinator ",
@@ -581,7 +611,11 @@ const SenatorialDistrictCoordinator : Leader[] = [
 ];
 
 const LocalGovernmentCoordinators: Leader[] = [
-  { name: "Comr. Samuel Essien", role: "Abak Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/01_Comr_Samuel_Essien_Abak_uhsqik.png" },
+  { name: "Comr. Samuel Essien", 
+    role: "Abak Local Government Coordinator", 
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741517/01_Comr_Samuel_Essien_Abak_uhsqik.png" 
+  },
+
   { name: "Macus Abraham Isaac", role: "Eastern Obolo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741516/02_Macus_Abraham_Isaac_Eastern_Obolo_ogbye0.png" },
   { name: "Jolly James Atai", role: "Eket Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741516/03_Jolly_James_Atai_Eket_domisn.png" },
   { name: "Pst. Macauley J. Nyoho", role: "Esit Eket Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741516/04_Pst_Macauley_J_Nyoho_Esit_Eket_pe3wng.png" },
