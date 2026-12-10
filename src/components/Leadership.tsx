@@ -186,6 +186,7 @@ const commissioners: Leader[] = [
     role: "LAGOS STATE COMMISSIONER",
     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1784107393/WhatsApp_Image_2026-07-03_at_12.49.04_c7epvt.jpg",
   },
+  { name: "Engr. James Meneko", role: "Delta State Commissioner", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfrd.png" },
   {
     name: "ADETAYO FUNMITO ADESEYE",
     role: "OGUN STATE COMMISSIONER",
@@ -566,6 +567,9 @@ const SenatorialDistrictCoordinator : Leader[] = [
     role: "Senatorial District Coordinator Lagos West ",
     image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795604825/WhatsApp_Image_2026-11-25_at_11.34.46_nnhylv.jpg",
   },
+   { name: "Frank Uromieyaghan", role: "Delta South Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743906/02_Frank_Uromieyaghan_Delta_South_Senatorial_District_Coordinator_liy2ub.png" },
+  { name: "Chief Osita Ijomah", role: "Delta North Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/03_Chief_Osita_Ijomah_Delta_North_Senatorial_District_Coordinator_q1b6eb.png" },
+  { name: "Mrs. Kate Temisa", role: "Delta Central Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/04_Mrs_Kate_Temisa_Delta_Central_Senatorial_District_Coordinator_o4vmji.png" },
   // {
   //   name: "",
   //   role: "Senatorial District Coordinator ",
@@ -609,10 +613,8 @@ const LocalGovernmentCoordinators: Leader[] = [
   { name: "Victor Kponuko E.", role: "Urue Offiong/Uruko Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/30_Victor_Kponuko_E_Urue_Offiong_Uruko_g7hjkx.png" },
   { name: "Victor James Orok", role: "Uyo Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796741519/31_Victor_James_Orok_Uyo_LG_x70jik.png" },
 
-   { name: "Engr. James Meneko", role: "Delta State Commissioner", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfrd.png" },
-  { name: "Frank Uromieyaghan", role: "Delta South Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743906/02_Frank_Uromieyaghan_Delta_South_Senatorial_District_Coordinator_liy2ub.png" },
-  { name: "Chief Osita Ijomah", role: "Delta North Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/03_Chief_Osita_Ijomah_Delta_North_Senatorial_District_Coordinator_q1b6eb.png" },
-  { name: "Mrs. Kate Temisa", role: "Delta Central Senatorial District Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/04_Mrs_Kate_Temisa_Delta_Central_Senatorial_District_Coordinator_o4vmji.png" },
+   
+ 
   { name: "Joy Eleojo Abah", role: "Uvwie Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743908/05_Joy_Eleojo_Abah_Uvwie_vuuxsf.png" },
   { name: "Okwa Oghenochuko Joy", role: "Udu Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743909/06_Okwa_Oghenochuko_Joy_Udu_ux5le6.png" },
   { name: "Friday Odomoero Jesse", role: "Ughelli South Local Government Coordinator", image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743909/07_Friday_Odomoero_Jesse_Ughelli_South_mphkwr.png" },
@@ -665,15 +667,19 @@ const LocalGovernmentCoordinators: Leader[] = [
 ];
 
 function LeaderCard({ leader, index }: { leader: Leader; index: number }) {
-  const initials = leader.name === "TBA"
+  const name = leader.name.trim();
+  const initials = name === "TBA"
     ? "TBA"
-    : leader.name.split(" ").map((n) => n[0]).slice(0, 2).join("").toUpperCase();
+    : name.split(" ").map((n) => n[0]).slice(0, 2).join("").toUpperCase();
 
   return (
     <motion.div
-      variants={{ hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0 } }}
-      transition={{ duration: 0.5, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
-      className={`group relative flex flex-col items-center rounded-2xl border bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-navy/10 ${
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      whileHover={{ y: -6, transition: { duration: 0.2, delay: 0 } }}
+      transition={{ duration: 0.5, delay: (index % 4) * 0.06, ease: [0.22, 1, 0.36, 1] }}
+      className={`group relative flex flex-col items-center rounded-2xl border bg-white p-6 text-center shadow-sm transition-[box-shadow] duration-300 hover:shadow-xl hover:shadow-navy/10 ${
         leader.highlight ? "border-brand/30 ring-1 ring-brand/20" : "border-navy/10"
       }`}
     >
@@ -714,156 +720,87 @@ function LeaderCard({ leader, index }: { leader: Leader; index: number }) {
   );
 }
 
+function LeaderGrid({ people }: { people: Leader[] }) {
+  return (
+    <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+      {people.map((leader, i) => (
+        <LeaderCard key={`${leader.name}-${leader.role}-${i}`} leader={leader} index={i} />
+      ))}
+    </div>
+  );
+}
+
 export default function Leadership() {
   return (
     <section id="leadership" className="bg-mist py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
-          <div className="max-w-2xl">
-            <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-              Leadership
-            </span>
-            <h2 className="mt-3 font-heading text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">
-              The team driving reform
-            </h2>
-            <p className="mt-3 text-base text-navy/60">
-              Meet the National Working Committee leading PHHTTAI's advocacy for
-              tax reform across Nigeria.
-            </p>
-          </div>
-          {/* <Link
-            href="/about"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-navy transition-colors hover:text-brand-600"
-          >
-            Full organogram
-            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
-            </svg>
-          </Link> */}
+        <div className="mb-10 max-w-2xl">
+          <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
+            Leadership
+          </span>
+          <h2 className="mt-3 font-heading text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">
+            The team driving reform
+          </h2>
+          <p className="mt-3 text-base text-navy/60">
+            Meet the National Working Committee leading PHHTTAI&apos;s advocacy for
+            tax reform across Nigeria.
+          </p>
         </div>
 
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.1 }}
-          transition={{ staggerChildren: 0.07 }}
-          className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
-        >
-          {leaders.map((leader, i) => (
-            <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
-          ))}
-        </motion.div>
+        <LeaderGrid people={leaders} />
 
-         {/* Commissioners subsection */}
-        <div className="mt-16">
-          <div className="mb-8">
-            <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-              Commissioners
-            </span>
-            <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
-              State Commissioners
-            </h3>
-            <p className="mt-2 text-base text-navy/60">
-             Commissioners representing PHHTTAI across Nigeria's states.
-            </p>
-          </div>
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
-            transition={{ staggerChildren: 0.07 }}
-            className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
-          >
-            {commissioners.map((leader, i) => (
-              <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
-            ))}
-          </motion.div>
-        </div>
-
-        {/* Women Wings subsection */}
-        <div className="mt-16">
-          <div className="mb-8">
-            <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-              Women Wings
-            </span>
-            <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
-              Women Wings
-            </h3>
-            <p className="mt-2 text-base text-navy/60">
-              Women Wings representing PHHTTAI across Nigeria's states.
-            </p>
-          </div>
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
-            transition={{ staggerChildren: 0.07 }}
-            className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
-          >
-            {womenWings.map((leader, i) => (
-              <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
-            ))}
-          </motion.div>
-        </div>
-
-       
-
-        {/* Senatorial District Coordinators subsection */}
-        <div className="mt-16">
-          <div className="mb-8">
-            <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-              Senatorial District Coordinators
-            </span>
-            <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
-              Senatorial District Coordinators
-            </h3>
-            <p className="mt-2 text-base text-navy/60">
-              Representing PHHTTAI across Nigeria's states.
-            </p>
-          </div>
-          
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
-            transition={{ staggerChildren: 0.07 }}
-            className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
-          >
-            {SenatorialDistrictCoordinator.map((leader, i) => (
-              <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
-            ))}
-          </motion.div>
-        </div>
-        {/* Local Government Coordinators subsection */}
-          <div className="mt-16">
-  <div className="mb-8">
-    <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
-      Local Government Coordinators
-    </span>
-    <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
-      Local Government Coordinators
-    </h3>
-    <p className="mt-2 text-base text-navy/60">
-      Representing PHHTTAI across Nigeria&apos;s local governments.
-    </p>
-
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: "some" }}
-      transition={{ staggerChildren: 0.07 }}
-      className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4"
-    >
-      {LocalGovernmentCoordinators.map((leader, i) => (
-        <LeaderCard key={leader.name + leader.role} leader={leader} index={i} />
-      ))}
-    </motion.div>
-  </div>
-</div>
+        <Subsection
+          label="Commissioners"
+          title="State Commissioners"
+          description="Commissioners representing PHHTTAI across Nigeria&apos;s states."
+          people={commissioners}
+        />
+        <Subsection
+          label="Women Wings"
+          title="Women Wings"
+          description="Women Wings representing PHHTTAI across Nigeria&apos;s states."
+          people={womenWings}
+        />
+        <Subsection
+          label="Senatorial District Coordinators"
+          title="Senatorial District Coordinators"
+          description="Representing PHHTTAI across Nigeria&apos;s senatorial districts."
+          people={SenatorialDistrictCoordinator}
+        />
+        <Subsection
+          label="Local Government Coordinators"
+          title="Local Government Coordinators"
+          description="Representing PHHTTAI across Nigeria&apos;s local governments."
+          people={LocalGovernmentCoordinators}
+        />
       </div>
     </section>
+  );
+}
+
+function Subsection({
+  label,
+  title,
+  description,
+  people,
+}: {
+  label: string;
+  title: string;
+  description: string;
+  people: Leader[];
+}) {
+  return (
+    <div className="mt-16">
+      <div className="mb-8">
+        <span className="text-sm font-semibold uppercase tracking-widest text-brand-600">
+          {label}
+        </span>
+        <h3 className="mt-3 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+          {title}
+        </h3>
+        <p className="mt-2 text-base text-navy/60">{description}</p>
+      </div>
+      <LeaderGrid people={people} />
+    </div>
   );
 }
