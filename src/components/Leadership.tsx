@@ -275,6 +275,10 @@ const commissioners: Leader[] = [
     role: "ABIA STATE COMMISSIONER",
     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925540/WhatsApp_Image_2026-12-09_at_15.15.35_1_goskvl.jpg",
   },
+  {
+    name: "Alh. Umar salisu",
+    role: "KANO STATE COMMISSIONER",
+    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796925544/WhatsApp_Image_2026-12-09_at_16.52.14_1_hkxzgf.jpg"
   
 ];
 
