@@ -142,7 +142,7 @@ const leaders: Leader[] = [
   },
   {
     name: "Anthony obo Claudius ogosu",
-    role: "Dir of social welfare south south",
+    role: "Dir of social welfare south",
     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1789045163/WhatsApp_Image_2026-09-10_at_13.56.32_wp5iye.jpg",
   },
   {
