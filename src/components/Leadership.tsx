@@ -186,10 +186,7 @@ const commissioners: Leader[] = [
     role: "LAGOS STATE COMMISSIONER",
     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1784107393/WhatsApp_Image_2026-07-03_at_12.49.04_c7epvt.jpg",
   },
-  { name: "Engr. James Meneko",
-     role: "Delta State Commissioner", 
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743905/01_Engr_James_Meneko_Delta_State_Commissioner_fgwfrd.png"
-   },
+ 
   {
     name: "ADETAYO FUNMITO ADESEYE",
     role: "OGUN STATE COMMISSIONER",
@@ -408,11 +405,6 @@ const SenatorialDistrictCoordinator : Leader[] = [
     name: "LADE-FASUA FLORENCE",
     role: "Ondo Central Senatorial District Coordinator",
     image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795441102/WhatsApp_Image_2026-11-23_at_14.25.11_a90har.jpg",
-  },
-  {
-    name: "EDIAGBONYA MAUREEN IYORE",
-    role: "EDO NORTH SENATORIAL DISTRICT COORDINATOR",
-    image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795441102/WhatsApp_Image_2026-11-23_at_14.25.12_mkoa0f.jpg",
   },
   {
     name: "Amaka Ann Orogwu ",
