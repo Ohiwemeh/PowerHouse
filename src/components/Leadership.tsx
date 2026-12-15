@@ -571,16 +571,7 @@ const SenatorialDistrictCoordinator : Leader[] = [
     role: "Senatorial District Coordinator Lagos West ",
     image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795604825/WhatsApp_Image_2026-11-25_at_11.34.46_nnhylv.jpg",
   },
-   { name: "Frank Uromieyaghan", 
-    role: "Delta South Senatorial District Coordinator",
-     image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743906/02_Frank_Uromieyaghan_Delta_South_Senatorial_District_Coordinator_liy2ub.png"
-    },
-  { name: "Chief Osita Ijomah",
-    role: "Delta North Senatorial District Coordinator",
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/03_Chief_Osita_Ijomah_Delta_North_Senatorial_District_Coordinator_q1b6eb.png" },
-  { name: "Mrs. Kate Temisa", 
-    role: "Delta Central Senatorial District Coordinator", 
-    image: "https://res.cloudinary.com/dfdtcwwh3/image/upload/v1796743907/04_Mrs_Kate_Temisa_Delta_Central_Senatorial_District_Coordinator_o4vmji.png" },
+  
    {
     name: "Nwadinma Ogbonna Chijindu",
     role: "Abia South Senatorial District Coordinator",
