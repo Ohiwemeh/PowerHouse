@@ -406,11 +406,7 @@ const SenatorialDistrictCoordinator : Leader[] = [
     role: "Ondo Central Senatorial District Coordinator",
     image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795441102/WhatsApp_Image_2026-11-23_at_14.25.11_a90har.jpg",
   },
-  {
-    name: "Amaka Ann Orogwu ",
-    role: "Ebonyi North Senatorial District Coordinator ",
-    image:"https://res.cloudinary.com/dfdtcwwh3/image/upload/v1795441101/WhatsApp_Image_2026-11-23_at_14.25.12_1_hs7bdi.jpg",
-  },
+
   {
     name: "Samuel chuks onwochei",
     role: "Lagos State central senatorial district coordinator ",
